@@ -1,0 +1,11 @@
+*{box-sizing: border-box;}
+.container {display: flex; height:100vh;}
+.menu {width: 250px;background-color: black; color: white;}
+.principal {flex: 1; display: flex; flex-direction: column;}
+.conteudo {flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 10px;}
+header {background-color: red; height: 60px; color: white;}
+.blocos {display: flex; gap: 10px; height: 100px;}
+.blocos div {flex:1; background-color: lightskyblue;}
+.maior {display: flex; gap: 10px; flex:1;}
+.maior div:first-child {flex: 2; background-color: orange;}
+.maior div:last-child {flex: 1; background-color: lightgreen;}

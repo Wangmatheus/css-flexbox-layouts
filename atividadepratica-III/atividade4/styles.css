@@ -1,0 +1,6 @@
+.container {display: flex; height:100vh;flex-direction: column;}
+header {background-color: red; height: 60px;}
+.abas {margin-bottom: 10px; display: flex; background-color: black; height: 60px; color: white;}
+.abas div {flex: 1; display: flex; justify-content: center; align-items: center;}
+.conteudo {display: flex; flex-wrap: wrap; flex: 1; gap: 10px;}
+.conteudo div {flex: 1 1 calc(50% - 10px); height: 100px; background-color: rgb(0, 238, 0);}
