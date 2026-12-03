@@ -1,22 +1,76 @@
-# ATIVIDADE PRÁTICA III - Desenvolvimento Web I
+# Atividade Prática 3 — Layouts com CSS Flexbox
 
-Este repositório contém a resolução da terceira atividade prática da disciplina de Desenvolvimento Web I (Alfa UNIPAC). O foco principal foi a aplicação de **CSS Flexbox** para estruturar diferentes modelos de layouts responsivos e organizados.
+Projeto acadêmico desenvolvido na disciplina de Desenvolvimento Web I, com foco na construção de diferentes layouts utilizando CSS Flexbox.
 
-## 🛠️ Tecnologias Utilizadas
+## Sobre o projeto
 
-* HTML5 semântico
-* CSS3 (Flexbox avançado)
-* Padronização de CSS Externo
+A atividade consiste na criação de cinco estruturas de layout, explorando diferentes possibilidades de organização, alinhamento e distribuição de elementos em páginas web.
 
-## 📋 Atividades Desenvolvidas
+## Layouts desenvolvidos
 
-1. **Layout com Menu Lateral:** Estrutura com sidebar fixa e blocos de conteúdo dinâmicos.
-2. **Seção Hero & CTA:** Centralização perfeita de elementos e uso de `flex-wrap`.
-3. **Dashboard Proporcional:** Gerenciamento de espaços usando a propriedade `flex` (proporções 2:1).
-4. **Sistema de Abas:** Navegação horizontal flexível e conteúdo em colunas automáticas.
-5. **Grid de Elementos:** Galeria com 6 blocos organizados em linhas de 3 usando `calc()`.
+1. **Menu lateral:** estrutura com barra lateral e área de conteúdo.
+2. **Seção Hero e CTA:** organização e centralização de elementos utilizando Flexbox.
+3. **Dashboard proporcional:** distribuição de espaços com diferentes proporções.
+4. **Sistema de abas:** organização horizontal de navegação e conteúdo.
+5. **Galeria de elementos:** disposição de blocos em linhas e colunas.
+
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- CSS Flexbox
+
+## Conceitos praticados
+
+- `display: flex`
+- `justify-content`
+- `align-items`
+- `flex-direction`
+- `flex-wrap`
+- `flex`
+- Organização e distribuição de elementos
+- Criação de layouts responsivos
+
+## Objetivo de aprendizagem
+
+Compreender o funcionamento do Flexbox e desenvolver layouts organizados, explorando alinhamento, distribuição de espaço e posicionamento de elementos.
 
 ---
 
-**Aluno:** Matheus Rihs Matos Wang
-**Instituição:** Alfa UNIPAC
+## Practical Activity 3 — CSS Flexbox Layouts
+
+Academic project developed as part of the Web Development I course, focusing on creating different layouts using CSS Flexbox.
+
+### Project Overview
+
+The activity consists of five layout structures exploring different ways to organize, align and distribute elements on web pages.
+
+### Developed Layouts
+
+1. **Sidebar Layout:** structure with a side menu and content area.
+2. **Hero and CTA Section:** element alignment and centering using Flexbox.
+3. **Proportional Dashboard:** space distribution using different proportions.
+4. **Tab System:** horizontal navigation and content organization.
+5. **Element Gallery:** arrangement of blocks into rows and columns.
+
+### Technologies
+
+- HTML5
+- CSS3
+- CSS Flexbox
+
+### Concepts Practiced
+
+- Flexbox layout model
+- Element alignment and distribution
+- Flexible containers
+- Responsive layout fundamentals
+- CSS properties for positioning and sizing
+
+### Learning Objective
+
+Understand how Flexbox works and apply its properties to create organized and flexible web layouts.
+
+---
+
+**Contexto:** Projeto desenvolvido para fins acadêmicos.
